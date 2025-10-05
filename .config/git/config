@@ -1,0 +1,6 @@
+[user]
+	name = Lucas Wolf
+	email = iamlucaswolf@gmail.com
+
+[include]
+    path = ~/.config/git/config.local
